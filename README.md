@@ -1,4 +1,4 @@
-Hey, I'm Dishu! 👋
+Hey, I'm Divyanshu! 👋
 
 💻 Aspiring Software Engineer | Tech Enthusiast
 
